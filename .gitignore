@@ -1,0 +1,19 @@
+# Base de datos generada localmente (se recrea sola al correr la app)
+clima.db
+*.db
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Cache y config local de Streamlit
+.streamlit/secrets.toml
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
